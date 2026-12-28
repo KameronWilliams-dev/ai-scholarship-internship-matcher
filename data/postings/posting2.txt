@@ -1,0 +1,66 @@
+Link:
+https://careers.skyworksinc.com/job/Software-Engineering-Intern%2C-SWR/78758-en_US
+Job Description
+Job Title:  Software Engineering Intern, SWR
+Posting Start Date:  10/26/26
+Job Location(s):  Greensboro - Thorndike
+If you are looking for a challenging and exciting career in the world of technology, then look no further. Skyworks is an innovator of high-performance analog semiconductors whose solutions are powering the wireless networking revolution. Through our broad technology expertise and one of the most extensive product portfolios in the industry, we are Connecting Everyone and Everything, All the Time.
+
+ 
+
+At Skyworks, you will find a fast-paced environment with a strong focus on global collaboration, minimal layers of management, and the freedom to make meaningful contributions in a setting that encourages creative thinking. We are excited about the opportunity to work with you and glad you want to be part of a team of talented individuals who together are changing the way the world communicates.
+
+Requisition ID: 78758 
+
+Job Description: 
+Description
+ 
+
+Skyworks' Internship Program is designed for college students currently enrolled in an accredited Bachelor’s, Master’s, or PhD program. Skyworks offers real work experience, exposure to upper management, and the opportunity to pursue full-time opportunities, as available. 
+
+ 
+
+Skyworks' Internship Program offers:
+
+Challenging, skill-building assignments
+Mentoring and coaching from industry experts
+Launch & Learns and other learning opportunities
+Collaborative team-based work environment
+Networking and social events
+Final presentation to business leaders
+ 
+
+Skyworks' Software Engineering, SWR Internships are offered in our Technology & Manufacturing (TMG) business group. Specific projects and responsibilities will be determined based on the business needs at the time of the internship assignment.
+
+ 
+
+Role Description:
+
+Skyworks' Software R&D team is seeking a talented Software Engineering Intern. The ideal candidate chosen for this role will work closely with mentors developing Design Automation and High-Performance Computing applications. The candidate will use Python, REST APIs, and SQL in conjunction with existing Software and APIs. 
+
+
+This position is not eligible for visa sponsorship by the Company.
+
+Responsibilities
+Creating custom Python applications
+Development of integrated GUI’s
+Software API call analysis and benchmarking
+Writing and maintaining unit tests
+Determining operational practicality
+Provide comprehensive support to internal customers; achieve resolution to outstanding problems, or issues
+Planning and writing efficient, well-structured code following documented best practices
+Required Experience and Skills
+Degree: Computer Science (College of Engineering)
+Experience with SQL databases
+Good Python/C++ programming capabilities
+Familiarity with version control utilizing Git
+Strong familiarity with the use of IDEs for development and troubleshooting
+Excellent debugging and problem-solving skills
+Strong understanding of algorithms and data-structures
+Excellent communication and interpersonal skills
+Self-motivated, independent, proactive, detail oriented, and responsible team-player
+The typical pay range for an Engineering intern across the U.S. is currently USD $29.00 - $49.00 per hour and for a Non-Engineering intern across the U.S. is currently USD $23.00 - $42.00 per hour. Starting pay will depend on level of education, the ultimate job duties and requirements, and work location. Skyworks has different pay ranges for different work locations in the U.S.
+
+ 
+
+Skyworks is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, age, sex, sexual orientation, gender identity, national origin, disability, protected veteran status, or any other characteristic protected by law. Skyworks strives to create an accessible workplace; if you need an accommodation due to a disability, please contact us at accommodations@skyworks.com.

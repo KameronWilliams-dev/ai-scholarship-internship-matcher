@@ -1,0 +1,42 @@
+Link:
+https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/70135/?utm_medium=jobshare&utm_source=Jobportal_Handshake
+Job Description
+As a key member of our Enterprise Technology team, you’ll play a critical part in shaping the future of mobility. You will leverage advanced technology to redefine the transportation landscape, solve real human problems, and improve people’s lives.
+
+Responsibilities
+What can you expect to do?
+
+· Define, design, develop and deploy applications/services with a cloud-first focus.
+
+· Use agile, test-driven development principles to ensure quality, on-time delivery
+
+· Contribute to development activities using Software Craftsmanship/Clean Code principles, practices and tools.
+
+· Collaborate with global, cross-functional stakeholders and a balanced team of developers to deliver projects and features
+
+Qualifications
+Requirements:
+
+Currently pursuing a degree in Computer Science, Software Engineering, or a related field.
+
+Minimum GPA of 3.0 on a 4.0 scale (or equivalent)
+
+Must be local or willing to relocate to work full time during the 12 week internship session in summer 2026
+
+ 
+
+What are we looking for?
+
+Experience in software development methodologies, tools, standards and procedures for high quality software development such as Java, Python, or similar
+
+Familiarity with cloud computing concepts and technologies (or willingness to learn).
+
+Basic understanding of DevOps practices and tools (e.g., version control systems like Git).
+
+Full stack software development using Angular framework and Springboot
+
+Functional languages such as Java, JavaScript, TypeScript, or similar
+
+Knowledge of software delivery tools (e.g. GitHub, Jenkins, Tekton, etc.)
+
+You may not check every box, or your experience may look a little different from what we've outlined, but if you think you can bring value to Ford Motor Company, we encourage you to apply!

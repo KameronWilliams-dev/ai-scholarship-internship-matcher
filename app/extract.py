@@ -19,9 +19,11 @@ Posting:
 def extract_posting(text):
     response = client.messages.create(
         model="claude-haiku-5-5",
-        max_tokens=1000,
+        max_tokens=2000,
         messages=[{"role": "user", "content": PROMPT + text}],
     )
+    if response.stop_reason == "max_tokens":
+        raise ValueError("AI response was cut off. Try raising max_tokens.")
     text = next(block.text for block in response.content if block.type == "text")
     text = text.strip().removeprefix("```json").removeprefix("```").removesuffix("```")
     return json.loads(text)

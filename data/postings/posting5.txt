@@ -1,0 +1,40 @@
+Link:
+https://app.joinhandshake.com/jobs/12092319
+Job description
+Ready to make an impact? Join our team for the onsite 10-week Summer 2027 Internship Program (May 17 - July 23, 2027) at our headquarters in Wilmington, NC.
+
+How this role impacts Live Oak and its people
+The architecture team partners with other departments, and the engineering teams that support them, to take their technology needs from ideation to rollout. Our work helps eliminate the hurdles to deploying new technology, making everyone more efficient.
+
+That means the tools you help design and build get used by real teams doing real work — lenders, analysts, and operations staff who serve small business owners across the country. When a process gets faster or a system finally talks to another system, someone's day gets better. You'll be close enough to that work to see it happen.
+
+What you'll do at Live Oak
+You'll work with our engineers and stakeholders to help integrate new vendors and AI into the daily processes that run the bank. Using AI and other developer tools, you'll create designs and proofs of concept for new integrations as well as deliver features for internal tools.
+
+Day to day, you can expect to
+Sit in on conversations with business teams to understand what they actually need, then help translate that into a technical approach
+Build proofs of concept quickly, using AI coding tools to move faster than a traditional internship would allow
+Read and work within existing codebases you didn't write
+Write and test integrations between internal systems and third-party vendor platforms
+Document your designs so the next person can pick them up
+Present what you built to engineers and stakeholders at the end of the internship
+Maintain a high standard of regulatory awareness including BSA, AML, CIP, and OFAC.
+You'll be paired with an experienced engineer or architect who serves as your mentor. Asking questions is expected, not a sign you're behind.
+Required experience
+Sophomore, junior, or senior pursuing a degree in computer science, computer engineering, or an equivalent field
+Experience using coding tools like VS Code or similar
+Experience using Git repositories and platforms such as GitHub or GitLab
+Working proficiency in at least one programming language — Python, Java, JavaScript/TypeScript, or C#. We don't expect production experience
+Ability to read and understand code you didn't write
+Familiarity with APIs and how systems communicate, including REST and JSON
+Clear written and verbal communication, since this role sits between engineers and business stakeholders
+Curiosity and comfort with ambiguity — proofs of concept rarely come with instructions
+Preferred experience
+Experience using AI coding tools and workflows such as Claude Code or Cursor, including connecting them to external systems through MCP servers
+Experience building and deploying a working application, even a small personal project
+Exposure to a cloud platform such as AWS, Azure, or Google Cloud
+Coursework or projects involving system design, software architecture, or technical diagramming
+Familiarity with CI/CD pipelines or automated testing
+Interest in financial services, fintech, or working in a regulated industry
+A prior internship, hackathon project, or open-source contribution you can walk us through
+Familiarity with low-code, no-code, or workflow automation tools

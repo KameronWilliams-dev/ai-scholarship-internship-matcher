@@ -1,0 +1,80 @@
+Link:
+https://app.joinhandshake.com/jobs/12087741
+Job description
+Software Developer Intern – AI, Cloud & SecurityBouMatic | Global Software Engineering | Madison, WI - Onsite | [Summer 2027 Internship]
+
+ 
+
+About BouMatic
+BouMatic has been building milking technology for dairy farmers for more than 80 years. Our headquarters are in Madison, Wisconsin, and our dealer network covers nearly 60 countries. Today, a large part of what we build is software: connected systems on farms around the world that send data to the cloud, where we turn it into insights for farmers, dealers and our own engineers. Our Global Software Engineering team in Moncton builds and secures that platform.
+
+ 
+
+The Internship
+You will join the team that builds our cloud, data and AI platform and work on real projects with guidance from senior engineers. You'll take on a scoped project, ship something that works, and present it to the team at the end of your term.
+
+Possible projects, depending on your interests and our current priorities:
+
+   • Applied AI: help build and evaluate AI assistants and LLM-based tools (retrieval/RAG, agents, evaluation) for customer support and internal teams.
+
+   • Telemetry & observability: build pipelines and dashboards on AWS that turn device telemetry and logs from thousands of connected systems into alerts and insights.
+
+   • Cyber security: help harden our connected devices and cloud services, for example through vulnerability scanning, monitoring and anomaly detection, secure configuration and incident-response tooling.
+
+   • Cloud engineering: automate infrastructure, deployments and cost reporting with infrastructure-as-code and CI/CD.
+
+ 
+
+What You'll Do
+   • Build and deploy services on AWS (e.g. Lambda, S3, IoT Core, Kinesis, CloudWatch, Bedrock)
+
+   • Design data pipelines and apply ML or LLMs to real-world telemetry and support data
+
+   • Help find and fix security weaknesses, and build tools that detect unusual behaviour
+
+   • Write production-quality code with the team using Git, code review and agile sprints
+
+   • Document your work so the team can build on it after your term ends
+
+ 
+
+What We're Looking For
+You don't need to tick every box, and most strong candidates won't. We care more about curiosity and how you approach problems than about any checklist.
+
+   • Currently enrolled in Computer Science, Software or Computer Engineering, Data Science, Cyber Security or a related program
+
+   • Programming experience in Python; C# or TypeScript is a plus
+
+   • Exposure to a cloud platform, ideally AWS (coursework, personal projects or certifications all count)
+
+   • Interest in AI/ML or LLMs, and a working grasp of data structures, algorithms and basic statistics
+
+   • Basic understanding of networking and security concepts (TCP/IP, TLS, authentication, least privilege)
+
+   • Comfort with Git, and clear communication: you can explain what you built and why
+
+ 
+
+Nice to have: AWS certification (e.g. Cloud Practitioner, Solutions Architect Associate); infrastructure-as-code (Terraform, CDK, CloudFormation); time-series or streaming data; observability tools (Grafana, OpenTelemetry); CTF, homelab or security tooling experience; IoT or industrial systems; an agriculture background; personal or hackathon projects you can show us.
+
+ 
+
+Why BouMatic
+   • Your work will run in production on a global platform, not in a demo
+
+   • Hands-on experience with AI, cloud, data and security all in one role
+
+   • Mentorship from engineers who build software used around the world
+
+   • A small team where interns get real ownership and real feedback
+
+ 
+
+How to Apply
+Send your resume, a short note about a project you're proud of, and links to GitHub or a portfolio if you have them, to hr@boumatic.com by February 28, 2027.
+
+ 
+
+* This program is open only to candidates who currently reside in the United States or Canada.
+
+Less

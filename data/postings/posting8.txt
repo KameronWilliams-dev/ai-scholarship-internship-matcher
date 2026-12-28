@@ -1,0 +1,52 @@
+Link:
+https://app.joinhandshake.com/job-search/12185111?page=1&per_page=25
+Job description
+About Rebel Audio
+
+Rebel Audio (rebelaudio.ai) is an AI-powered podcast and video studio for independent creators, based in Franklin, Tennessee. Creators upload an episode and Rebel helps them edit it, cut clips for social, dub it into other languages, and publish to Spotify, YouTube, Apple Podcasts and more from one place. We're a small team that ships fast, and our users are podcasters, YouTubers and creator studios.
+
+About the role
+
+We're hiring a part-time AI engineering intern for the spring 2027 semester. You'll work directly with the founding team on the AI features creators use every day in Rebel: editing, clip picking, transcripts, dubbing and our Ask Rebel assistant. You'll ship real code to production and see creators use it.
+
+What you'll do
+
+• Build and improve features that use large language models (Claude and others) for editing, clips, show notes and the Ask Rebel assistant
+
+• Write prompts, evals and test sets, and measure whether a change actually makes the output better
+
+• Work on our TypeScript services on AWS (Lambda, GraphQL, Bedrock) and our Next.js web app
+
+• Help with audio and video AI pipelines such as transcription, AI voice and dubbing
+
+• Track the cost, speed and quality of AI calls and suggest ways to improve them
+
+• Write clear pull requests and short notes on what you built
+
+What we're looking for
+
+• Currently enrolled undergraduate or graduate student in computer science, computer engineering, data science or a related field
+
+• Solid programming in TypeScript/JavaScript or Python
+
+• You've built something with an LLM API (a class project, hackathon or side project counts)
+
+• Comfortable with Git and reading other people's code
+
+• Organized and able to work on your own remotely
+
+• Nice to have: AWS, React or Next.js, GraphQL, audio or video processing; interest in podcasts or the creator economy
+
+Details
+
+• Pay: $30 per hour
+
+• Schedule: about 15 hours a week, flexible around classes
+
+• Location: remote (United States)
+
+• Dates: mid-January 2027 through May 2027
+
+How to apply
+
+Apply on Handshake with your resume. A link to your GitHub or a project you've built is welcome.
