@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Internship Matcher</title>
+    <style>
+        body { font-family: sans-serif; margin: 40px; }
+        table { border-collapse: collapse; width: 100%; }
+        th, td { border: 1px solid #ccc; padding: 8px; text-align: left; }
+        th { background: #f0f0f0; }
+    </style>
+</head>
+<body>
+    <h1>Internship Matcher</h1>
+    <table>
+        <tr>
+            <th>Organization</th>
+            <th>Title</th>
+            <th>Deadline</th>
+            <th>Match</th>
+            <th>Missing</th>
+        </tr>
+        {% for row in rows %}
+        <tr>
+            <td><a href="{{ row.posting.link }}">{{ row.posting.organization }}</a></td>
+            <td>{{ row.posting.title or "—" }}</td>
+            <td>{{ row.posting.deadline or "None listed" }}</td>
+            <td>{{ row.score ~ "%" if row.score is not none else "—" }}</td>
+            <td>{{ row.missing | join(", ") }}</td>
+        </tr>
+        {% endfor %}
+    </table>
+</body>
+</html>
