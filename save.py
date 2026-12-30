@@ -27,6 +27,7 @@ def save_post(path):
             eligibility = data["eligibility"],
             location = data["location"],
             preferred_skills=json.dumps(data["preferred_skills"]),
+            technologies = json.dumps(data["technologies"])
         )
         db.session.add(posting)
         db.session.commit()

@@ -13,4 +13,5 @@ class Posting(db.Model):
     eligibility = db.Column(db.Text())
     required_skills = db.Column(db.Text())
     preferred_skills = db.Column(db.Text())
+    technologies = db.Column(db.Text())
 

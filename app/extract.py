@@ -9,7 +9,7 @@ client = Anthropic(api_key=os.getenv("ANTHROPIC_API_KEY"))
 
 PROMPT = """Read this internship or scholarship posting. Reply with only JSON, using these keys:
 "title", "organization", "type" ("internship" or "scholarship"), "deadline" (YYYY-MM-DD, or null if none is listed),
-"location", "required_skills" (a list), "preferred_skills" (a list), "eligibility" (a short summary).
+"location", "required_skills" (a list), "preferred_skills" (a list), "eligibility" (a short summary),"technologies" (a list of specific languages, frameworks and tools mentioned anywhere in the posting, as short names like "Python", "SQL", "AWS", "Git").
 Do not guess. If something isn't in the posting, use null or an empty list.
 
 Posting:
