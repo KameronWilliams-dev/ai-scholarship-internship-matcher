@@ -2,6 +2,8 @@
 
 A Python tool that reads internship and scholarship postings, uses the Claude API to pull out the key details, and scores how well each one matches my skills.
 
+## Live Demo: https://internship-matcher-e6w5.onrender.com
+
 ## What it does
 - **Extracts** title, organization, deadline, location, eligibility, skills, and technologies from a pasted posting
 - **Saves** each posting to a SQLite database, skipping ones already saved so they don't cost another API call
