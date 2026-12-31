@@ -1,4 +1,5 @@
 import json
+import os
 from flask import Flask, render_template
 
 from app.match import match_score
@@ -6,7 +7,8 @@ from app.models import Posting,db
 
 def create_app():
     app = Flask(__name__)
-    app.config["SQLALCHEMY_DATABASE_URI"] = "sqlite:///matcher.db"
+    base_dir = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
+    app.config["SQLALCHEMY_DATABASE_URI"] = "sqlite:///" + os.path.join(base_dir, "data", "matcher.db")
     db.init_app(app)
 
     with app.app_context():
